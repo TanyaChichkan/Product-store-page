@@ -77,7 +77,6 @@ const config: Config = {
         muted: "var(--muted-text-color)",
         border: "var(--border-color)",
         "button-text": "var(--button-text-color)",
-        "header-bg": "var(--header-bg-color)",
         "card-image-bg": "var(--card-image-bg-color)",
         "card-image-overlay": "var(--card-image-overlay-color)",
         "card-bg": "var(--card-bg-color)"

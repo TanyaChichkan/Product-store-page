@@ -10,7 +10,6 @@ export const CLASSIC_BLUE_COLORS = {
   mutedText: "#5e5e5e",
   border: "#1e1c10",
   buttonText: "#1e1c10",
-  headerBg: "transparent",
   cardImageBg: "#f4eedb",
   cardImageOverlay: "transparent",
   cardBg: "#ffffff"
@@ -26,8 +25,7 @@ export const MODERN_EMERALD_COLORS = {
   mutedText: "#90b39d",
   border: "#2e4e3d",
   buttonText: "#041109",
-  headerBg: "#ffffff",
   cardImageBg: "#ffffff",
   cardImageOverlay: "#0000001a",
-  cardBg: "#ffffff"
+  cardBg: "transparent"
 } satisfies ThemeColors;

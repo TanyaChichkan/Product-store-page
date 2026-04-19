@@ -9,7 +9,7 @@ export const THEME_STORE_UI_BY_CONFIG = {
         "grid grid-cols-1 gap-x-[2rem] gap-y-[2.03125rem] sm:grid-cols-2 lg:grid-cols-4",
       headerVariant: "modernCentered",
       headerContainerClassName:
-        "flex w-full flex-col items-center bg-header-bg text-center",
+        "flex w-full flex-col items-center text-center",
       headerTitleWrapperClassName: "",
       headerTitleClassName: "font-emerald text-store-hero-modern font-bold uppercase text-foreground",
       headerDividerClassName: "mt-6 h-px w-[3rem] shrink-0 bg-border",
@@ -24,7 +24,7 @@ export const THEME_STORE_UI_BY_CONFIG = {
       gridClassName: "grid grid-cols-1 gap-store-grid md:grid-cols-2 xl:grid-cols-3",
       headerVariant: "urbanClassic",
       headerContainerClassName:
-        "flex w-full flex-col bg-header-bg max-w-[6.25rem]",
+        "flex w-full flex-col max-w-[6.25rem]",
       headerTitleWrapperClassName: "",
       headerTitleClassName: "w-full font-urbanHeading text-store-display font-bold uppercase text-foreground",
       headerDividerClassName: "",

@@ -20,7 +20,6 @@ export const generateThemeVars = (theme: ThemeConfig): CSSProperties => {
     "--muted-text-color": theme.colors.mutedText,
     "--border-color": theme.colors.border,
     "--button-text-color": theme.colors.buttonText,
-    "--header-bg-color": theme.colors.headerBg,
     "--card-image-bg-color": theme.colors.cardImageBg,
     "--card-image-overlay-color": theme.colors.cardImageOverlay,
     "--card-bg-color": theme.colors.cardBg

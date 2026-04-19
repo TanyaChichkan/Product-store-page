@@ -14,7 +14,6 @@ export type ThemeColors = {
   mutedText: string;
   border: string;
   buttonText: string;
-  headerBg: string;
   cardImageBg: string;
   cardImageOverlay: string;
   cardBg: string;
@@ -37,7 +36,6 @@ export type CssThemeVariables = {
   "--muted-text-color": string;
   "--border-color": string;
   "--button-text-color": string;
-  "--header-bg-color": string;
   "--card-image-bg-color": string;
   "--card-image-overlay-color": string;
   "--card-bg-color": string;
