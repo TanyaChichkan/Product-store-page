@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@source "../pages/**/*.{ts,tsx}";
+@source "../components/**/*.{ts,tsx}";
+
+@config "../tailwind.config.ts";
+
+
+:root {
+  /* ----- Color — Figma: Urban Essentials (default) ----- */
+  --primary-color: #ffd700;
+  --secondary-color: #f4eedb;
+  --accent-color: #ffd700;
+  --background-color: #fff9e8;
+  --surface-color: #ffffff;
+  --text-color: #1e1c10;
+  --muted-text-color: #5e5e5e;
+  --border-color: #1e1c10;
+  --button-text-color: #1e1c10;
+  --header-bg-color: transparent;
+  --card-bg-color: #ffffff;
+  --card-image-bg-color: #f4eedb;
+  --card-image-overlay-color: transparent;
+  
+  --space-0: 0;
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem; /* 8px */
+  --space-3: 0.75rem; /* 12px */
+  --space-4: 1rem; /* 16px */
+  --space-5: 1.25rem; /* 20px */
+  --space-6: 1.5rem; /* 24px */
+  --space-7: 1.75rem; /* 28px */
+  --space-8: 2rem; /* 32px */
+  --space-9: 2.25rem; /* 36px */
+  --space-10: 2.5rem; /* 40px */
+  --space-12: 3rem; /* 48px */
+  --space-14: 3.5rem; /* 56px */
+  --space-16: 4rem; /* 64px */
+  --space-20: 5rem; /* 80px */
+  --space-24: 6rem; /* 96px */
+
+  --store-shell-max-width: 80rem; /* 1280px — store shell; Tailwind max-w-shell */
+  --store-card-classic-image-height: 23.25rem; /* 372px */
+  --store-card-modern-image-height: 21.25rem; /* 340px */
+  --store-card-classic-description-max-width: 20.5rem; /* 328px */
+  --store-card-classic-cta-width: 9.875rem; /* 158px — classic “Add to cart” */
+  --store-card-classic-cta-height: 3rem; /* 48px */
+
+  --font-size-xs: 0.75rem; /* 12px */
+  --font-size-sm: 0.875rem; /* 14px */
+  --font-size-13: 0.8125rem; /* 13px — modern product meta */
+  --font-size-base: 1rem; /* 16px */
+  --font-size-2xl: 1.5rem; /* 24px — classic card title */
+  --font-size-3xl: 1.875rem; /* 30px — classic price */
+  --font-size-4xl: 2.25rem; /* 36px — modern page title */
+  --font-size-display: 3.75rem; /* 60px — classic hero */
+
+  --line-height-none: 1;
+  --line-height-tight-4: 1rem; /* 16px */
+  --line-height-tight-5: 1.25rem; /* 20px */
+  --line-height-snug: 1.375rem; /* 22px — button sm */
+  --line-height-body-sm-classic: 1.421875rem; /* 22.75px */
+  --store-card-classic-description-height: calc(3 * var(--line-height-body-sm-classic));
+  --line-height-meta-modern: 1.21875rem; /* 19.5px */
+  --line-height-title-classic: 1.875rem; /* 30px */
+  --line-height-price: 2.25rem; /* 36px */
+  --line-height-modern-hero: 2.5rem; /* 40px — leading-10 */
+  --line-height-display: 3.75rem; /* 60px */
+
+  --letter-spacing-display: -0.1875rem; /* -3px */
+  --letter-spacing-title-classic: -0.075rem; /* -1.2px */
+  --letter-spacing-modern-hero: 0.3375rem; /* 5.4px */
+  --letter-spacing-modern-card-title: -0.021875rem; /* -0.35px */
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Theme stacks (overridden per theme in _app); Tailwind uses --font-display / --font-body */
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-work-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-family-urban-heading: var(--font-display);
+  --font-family-urban-body: var(--font-body);
+  --font-family-emerald: var(--font-body);
+
+  /* ----- Radius ----- */
+  --radius-none: 0;
+  --radius-sm: 0.125rem; /* 2px */
+  --radius-md: 0.25rem; /* 4px */
+
+  /* ----- Border ----- */
+  --border-width-thin: 1px;
+  --border-width-medium: 2px;
+  --border-width-thick: 4px;
+
+  /* ----- Elevation / shadow (brutalist — uses theme border color) ----- */
+  --shadow-brutalist: 8px 8px 0 0 var(--border-color);
+  --shadow-brutalist-button: 4px 4px 0 0 var(--border-color);
+  --shadow-brutalist-button-hover: 3px 3px 0 0 var(--border-color);
+
+  /* ----- Overlays ----- */
+  --color-image-overlay: rgb(0 0 0 / 10%);
+
+  /* ----- Z-index ----- */
+  --z-base: 0;
+  --z-raised: 10;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
